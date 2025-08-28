@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Webpage</title>
+        <h1 style="color: brown;">Different kinds of Birds</h1>  
+        <body>
+            <div>
+                <h2 style="color: aqua;">Budgerigar</h2>
+                <img src="bianca-ackermann-zOKrNguZwKo-unsplash.jpg" width="400px" height="400px">
+                <video src="vecteezy_a-parakeet-with-various-types-of-colors-in-the-aviary_21490164.mp4" width="400px" height="400px" controls></video>
+                <audio src="budgie-singing-69316.mp3" controls></audio>
+            </div>
+            <div>
+                <h2 style="color: aqua;">Owl</h2>
+                <img src="pexels-pixabay-53977.jpg" width="400px" height="400px">
+                <video src="istockphoto-463125735-640_adpp_is.mp4" width="400px" height="400px" controls></video>
+                <audio src="owl-hooting-223549.mp3" controls></audio>
+            </div>
+            <div>
+                <h2 style="color: aqua;">Blue Jay</h2>
+                <img src="pexels-pixabay-45851.jpg" width="400px" height="400px">
+                <video src="15338081-uhd_3840_2160_25fps.mp4" width="400px" height="400px" controls></video>
+                <audio src="blue-jay-93532.mp3" controls></audio>
+            </div>
+        </body>  
+    </head>
+</html>
